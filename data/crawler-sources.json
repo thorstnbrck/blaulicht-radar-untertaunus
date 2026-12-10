@@ -1,34 +1,50 @@
 [
   {
-    "id": "kfv-rtk",
-    "name": "Kreisfeuerwehrverband Rheingau-Taunus",
+    "id": "kfv-untertaunus",
+    "name": "Kreisfeuerwehrverband Untertaunus e.V.",
     "organization": "Feuerwehr",
-    "region": "Rheingau-Taunus",
-    "url": "https://www.kfv-rtk.de/termine/",
+    "region": "Untertaunus",
+    "url": "https://www.kfv-untertaunus.de/",
     "enabled": true
   },
   {
-    "id": "ffw-heidenrod",
-    "name": "Freiwillige Feuerwehren Gemeinde Heidenrod",
-    "organization": "Feuerwehr",
+    "id": "gemeinde-heidenrod",
+    "name": "Gemeinde Heidenrod",
+    "organization": "Sonstige",
     "region": "Heidenrod",
-    "url": "https://www.gemeinde-heidenrod.de/veranstaltungen/",
+    "url": "https://www.heidenrod.de/",
+    "enabled": true
+  },
+  {
+    "id": "ffw-zorn",
+    "name": "Freiwillige Feuerwehr Heidenrod-Zorn",
+    "organization": "Feuerwehr",
+    "region": "Heidenrod-Zorn",
+    "url": "https://www.feuerwehr-zorn.de/",
     "enabled": true
   },
   {
     "id": "ffw-taunusstein",
-    "name": "Feuerwehr Taunusstein",
+    "name": "Freiwillige Feuerwehr Taunusstein",
     "organization": "Feuerwehr",
     "region": "Taunusstein",
-    "url": "https://www.feuerwehr-taunusstein.de/termine/",
+    "url": "https://www.feuerwehr-taunusstein.de/",
     "enabled": true
   },
   {
-    "id": "ffw-bad-schwalbach",
-    "name": "Feuerwehr Bad Schwalbach",
+    "id": "ffw-hahn",
+    "name": "Freiwillige Feuerwehr Taunusstein-Hahn",
     "organization": "Feuerwehr",
+    "region": "Taunusstein-Hahn",
+    "url": "https://www.ff-hahn.de/",
+    "enabled": true
+  },
+  {
+    "id": "stadt-bad-schwalbach",
+    "name": "Stadt Bad Schwalbach",
+    "organization": "Sonstige",
     "region": "Bad Schwalbach",
-    "url": "https://www.feuerwehr-badschwalbach.de/",
+    "url": "https://www.bad-schwalbach.de/",
     "enabled": true
   },
   {
@@ -36,23 +52,39 @@
     "name": "DRK Kreisverband Rheingau-Taunus",
     "organization": "DRK",
     "region": "Rheingau-Taunus",
-    "url": "https://www.drk-rheingau-taunus.de/aktuell/termine.html",
+    "url": "https://www.drk-rheingau-taunus.de/",
     "enabled": true
   },
   {
-    "id": "dlrg-aarbergen",
-    "name": "DLRG Ortsgruppe Aarbergen",
-    "organization": "DLRG",
-    "region": "Aarbergen",
-    "url": "https://aarbergen.dlrg.de/termine/",
+    "id": "drk-taunusstein",
+    "name": "DRK Ortsverein Taunusstein",
+    "organization": "DRK",
+    "region": "Taunusstein",
+    "url": "https://www.drk-taunusstein.de/",
     "enabled": true
   },
   {
-    "id": "dlrg-bad-schwalbach",
-    "name": "DLRG Ortsgruppe Bad Schwalbach",
+    "id": "dlrg-rtk",
+    "name": "DLRG Kreisverband Rheingau-Taunus",
     "organization": "DLRG",
-    "region": "Bad Schwalbach",
-    "url": "https://bad-schwalbach.dlrg.de/termine/",
+    "region": "Rheingau-Taunus",
+    "url": "https://rheingau-taunus.dlrg.de/",
+    "enabled": true
+  },
+  {
+    "id": "dlrg-michelbach",
+    "name": "DLRG Kreisgruppe Aarbergen-Michelbach",
+    "organization": "DLRG",
+    "region": "Aarbergen-Michelbach",
+    "url": "https://aarbergen-michelbach.dlrg.de/",
+    "enabled": true
+  },
+  {
+    "id": "dlrg-idsteiner-land",
+    "name": "DLRG Ortsgruppe Idsteiner Land",
+    "organization": "DLRG",
+    "region": "Idstein",
+    "url": "https://idsteiner-land.dlrg.de/",
     "enabled": true
   },
   {
@@ -60,15 +92,23 @@
     "name": "THW Ortsverband Idstein",
     "organization": "THW",
     "region": "Idstein",
-    "url": "https://ov-idstein.thw.de/aktuelles/veranstaltungen",
+    "url": "https://www.thw-idstein.de/",
     "enabled": true
   },
   {
     "id": "thw-geisenheim",
     "name": "THW Ortsverband Geisenheim",
     "organization": "THW",
-    "region": "Rheingau-Taunus",
-    "url": "https://ov-geisenheim.thw.de/aktuelles/veranstaltungen",
+    "region": "Geisenheim",
+    "url": "https://ov-geisenheim.thw.de/",
+    "enabled": true
+  },
+  {
+    "id": "thw-wiesbaden",
+    "name": "THW Ortsverband Wiesbaden",
+    "organization": "THW",
+    "region": "Wiesbaden",
+    "url": "https://ov-wiesbaden.thw.de/",
     "enabled": true
   },
   {
@@ -76,7 +116,7 @@
     "name": "ASB Regionalverband Westhessen",
     "organization": "ASB",
     "region": "Rheingau-Taunus",
-    "url": "https://www.asb-westhessen.de/aktuelles/termine",
+    "url": "https://www.asb-westhessen.de/",
     "enabled": true
   }
 ]
