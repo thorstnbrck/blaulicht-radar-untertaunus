@@ -1,0 +1,38 @@
+name: Wöchentlicher Blaulicht-Event-Crawler
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Untertaunus-Quellen nach neuen Events durchsuchen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/crawl-events.mjs
+
+      - name: Neue Events in data/events.json committen
+        run: |
+          if git diff --quiet data/events.json; then
+            echo "Keine neuen Events gefunden."
+            exit 0
+          fi
+          git config user.name "Blaulicht-Radar Bot"
+          git config user.email "bot@blaulicht-radar-heidenrod.local"
+          git add data/events.json
+          git commit -m "chore(crawler): neue Untertaunus-Events hinzugefügt"
+          git push
