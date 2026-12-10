@@ -16,7 +16,7 @@ const GEMINI_API_KEY = (
   process.env.VITE_GEMINI_API_KEY ||
   ''
 ).trim()
-const GEMINI_MODEL = 'gemini-2.5-flash'
+const GEMINI_MODEL = (process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim()
 const GEMINI_ENDPOINT = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`
 
 const GITHUB_TOKEN = (process.env.GITHUB_TOKEN || '').trim()
