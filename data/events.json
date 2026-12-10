@@ -80,6 +80,20 @@
     "updatedAt": "2026-12-10T14:24:26.351Z"
   },
   {
+    "id": "evt-f800cc59-b7c0-4799-b216-ab24a8fd8a4e",
+    "title": "111Tag der offenen Tür bei der Freiwilligen Feuerwehr Heidenrod-Laufenselden",
+    "date": "2027-08-14",
+    "startTime": "11:00",
+    "organization": "Feuerwehr",
+    "organizerName": "Feuerwehr",
+    "location": "kemel",
+    "eventType": "Tag der offenen Tür",
+    "ovStatus": "Offen / Zu prüfen",
+    "notes": "",
+    "createdAt": "2026-12-10T14:25:51.280Z",
+    "updatedAt": "2026-12-10T14:25:51.280Z"
+  },
+  {
     "id": "evt-2027-asb-hohenstein",
     "title": "Blaulicht-Familientag & Fahrzeugschau Hohenstein",
     "date": "2027-08-21",
