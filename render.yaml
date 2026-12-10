@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: blaulicht-radar-untertaunus
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: OV_PIN
+        value: "1953"
+      - key: GITHUB_BRANCH
+        value: "main"
+      - key: GITHUB_REPO
+        sync: false
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

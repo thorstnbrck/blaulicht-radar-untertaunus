@@ -1,0 +1,82 @@
+[
+  {
+    "id": "kfv-rtk",
+    "name": "Kreisfeuerwehrverband Rheingau-Taunus",
+    "organization": "Feuerwehr",
+    "region": "Rheingau-Taunus",
+    "url": "https://www.kfv-rtk.de/termine/",
+    "enabled": true
+  },
+  {
+    "id": "ffw-heidenrod",
+    "name": "Freiwillige Feuerwehren Gemeinde Heidenrod",
+    "organization": "Feuerwehr",
+    "region": "Heidenrod",
+    "url": "https://www.gemeinde-heidenrod.de/veranstaltungen/",
+    "enabled": true
+  },
+  {
+    "id": "ffw-taunusstein",
+    "name": "Feuerwehr Taunusstein",
+    "organization": "Feuerwehr",
+    "region": "Taunusstein",
+    "url": "https://www.feuerwehr-taunusstein.de/termine/",
+    "enabled": true
+  },
+  {
+    "id": "ffw-bad-schwalbach",
+    "name": "Feuerwehr Bad Schwalbach",
+    "organization": "Feuerwehr",
+    "region": "Bad Schwalbach",
+    "url": "https://www.feuerwehr-badschwalbach.de/",
+    "enabled": true
+  },
+  {
+    "id": "drk-rtk",
+    "name": "DRK Kreisverband Rheingau-Taunus",
+    "organization": "DRK",
+    "region": "Rheingau-Taunus",
+    "url": "https://www.drk-rheingau-taunus.de/aktuell/termine.html",
+    "enabled": true
+  },
+  {
+    "id": "dlrg-aarbergen",
+    "name": "DLRG Ortsgruppe Aarbergen",
+    "organization": "DLRG",
+    "region": "Aarbergen",
+    "url": "https://aarbergen.dlrg.de/termine/",
+    "enabled": true
+  },
+  {
+    "id": "dlrg-bad-schwalbach",
+    "name": "DLRG Ortsgruppe Bad Schwalbach",
+    "organization": "DLRG",
+    "region": "Bad Schwalbach",
+    "url": "https://bad-schwalbach.dlrg.de/termine/",
+    "enabled": true
+  },
+  {
+    "id": "thw-idstein",
+    "name": "THW Ortsverband Idstein",
+    "organization": "THW",
+    "region": "Idstein",
+    "url": "https://ov-idstein.thw.de/aktuelles/veranstaltungen",
+    "enabled": true
+  },
+  {
+    "id": "thw-geisenheim",
+    "name": "THW Ortsverband Geisenheim",
+    "organization": "THW",
+    "region": "Rheingau-Taunus",
+    "url": "https://ov-geisenheim.thw.de/aktuelles/veranstaltungen",
+    "enabled": true
+  },
+  {
+    "id": "asb-westhessen",
+    "name": "ASB Regionalverband Westhessen",
+    "organization": "ASB",
+    "region": "Rheingau-Taunus",
+    "url": "https://www.asb-westhessen.de/aktuelles/termine",
+    "enabled": true
+  }
+]
