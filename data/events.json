@@ -64,6 +64,22 @@
     "updatedAt": "2026-12-10T12:00:00.000Z"
   },
   {
+    "id": "evt-c5686afa-072b-40be-a077-5a6386eb7675",
+    "title": "Tag der offenen Tür",
+    "date": "2027-08-14",
+    "startTime": "11:00",
+    "endTime": "19:00",
+    "organization": "Feuerwehr",
+    "organizerName": "Freiwillige Feuerwehr Heidenrod-Laufenselden",
+    "location": "Feuerwehrgerätehaus Laufenselden, Heidenrod",
+    "eventType": "Tag der offenen Tür",
+    "sourceUrl": "https://www.feuerwehr-heidenrod.de",
+    "ovStatus": "Offen / Zu prüfen",
+    "notes": "Mit Fahrzeugschau, Jugendfeuerwehr-Übung und Hüpfburg.",
+    "createdAt": "2026-12-10T14:24:26.351Z",
+    "updatedAt": "2026-12-10T14:24:26.351Z"
+  },
+  {
     "id": "evt-2027-asb-hohenstein",
     "title": "Blaulicht-Familientag & Fahrzeugschau Hohenstein",
     "date": "2027-08-21",
