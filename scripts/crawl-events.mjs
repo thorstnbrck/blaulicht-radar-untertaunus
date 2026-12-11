@@ -53,6 +53,9 @@ const VALID_EVENT_TYPES = new Set([
 const RELEVANCE_REGEX =
   /(tag der offenen tür|sommerfest|herbstfest|frühlingsfest|jubiläum|fahrzeugschau|blaulicht|familientag|feuerwehrfest|gerätehaus|tag der technik|wasserrettungstag|veranstaltung|termin|fest)/i
 
+const EXCLUDE_TITLE_REGEX =
+  /(lehrgang|erste[\s-]?hilfe|rettungsschwimm|abzeichen|bootsführerschein|grundausbildung|ausbildung|blutspende|dienstabend|jahreshauptversammlung|mitgliederversammlung|seminar|schulung|prüfung|schwimmkurs|kurs\b)/i
+
 const SUBPAGE_LINK_REGEX =
   /<a\s[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi
 
@@ -235,8 +238,8 @@ Gib deine Ergebnisse als klare Liste mit Titel, Datum, Uhrzeit, Organisation, Ve
     {
       label: 'THW, DRK, DLRG, ASB & Malteser Rheingau-Taunus',
       prompt: `Recherchiere über Google Search echte, öffentlich angekündigte zukünftige Feste, Tage der offenen Tür, Jubiläen, Wasserrettungstage oder Fahrzeugschauen (ab ${todayIso}) von THW, DRK, DLRG, ASB und Malteser im Rheingau-Taunus-Kreis / Untertaunus (Heidenrod, Bad Schwalbach, Taunusstein, Aarbergen, Hohenstein, Idstein, Geisenheim, Eltville, Wiesbaden).
-Ignoriere reine Blutspendetermine und interne Dienstabende.
-Erfinde KEINE Termine! Nenne nur belegte Events mit konkretem Datum (YYYY-MM-DD) und echter Quellen-URL.`,
+Ignoriere strikt: Lehrgänge, Kurse, Erste-Hilfe-Kurse, Schwimm-/Rettungsschwimmkurse, Bootsführerschein, Grundausbildungen, Blutspendetermine und interne Dienstabende.
+Erfinde KEINE Termine! Nenne nur belegte öffentliche Feste/Events mit konkretem Datum (YYYY-MM-DD) und echter Quellen-URL.`,
     },
   ]
 
@@ -394,6 +397,7 @@ function buildValidatedCandidate(raw, fallback, todayIso, todayGerman) {
 
   const title = String(raw.title || '').trim()
   if (!title || title.length < 4) return null
+  if (EXCLUDE_TITLE_REGEX.test(title)) return null
 
   const organization = VALID_ORGS.has(raw.organization)
     ? raw.organization
