@@ -30,6 +30,21 @@
     "updatedAt": "2026-12-10T14:45:09.828Z"
   },
   {
+    "id": "evt-crawl-2027-06-11-28304cdc",
+    "title": "64. Hessentag in Idstein",
+    "date": "2027-06-11",
+    "startTime": "11:00",
+    "organization": "Malteser",
+    "organizerName": "Stadtverwaltung Idstein",
+    "location": "Idstein",
+    "eventType": "Tag der offenen Tür",
+    "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFf-CUnQjePqeP5QdDwOwSRy61bxaK1TucJEDeWn9jvZzWnDjVTSw8sHD6JlYUaUjqMnMWhjDdt2nCYnMxtg5rfPUPBYuVVHvj0Qxlr4R3BlQ2JEGGzK5U7MIWYk-5s62Ah4ZzUgoso9mDLHRpGi5wwmUfr1zYL-mFWinr48PYPDSRujep0dG2oTlFNpqoENgxcM1HKniWZs1dhXJKxvxol-rg_xu-IdEfu_P-88JZtcECe93__Prwf0Af8UZLKbPD5IEuDscXMURR0A==",
+    "ovStatus": "Offen / Zu prüfen",
+    "notes": "Automatisch per Wochen-Crawler gefunden (28.12.2026) – bitte prüfen",
+    "createdAt": "2026-12-28T15:53:38.893Z",
+    "updatedAt": "2026-12-28T15:53:38.893Z"
+  },
+  {
     "id": "evt-crawl-2027-11-19-5de05236",
     "title": "Blaulicht Winterzauber Bleidenstadt",
     "date": "2027-11-19",
